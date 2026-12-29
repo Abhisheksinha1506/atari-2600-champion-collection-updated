@@ -2,11 +2,32 @@
 
 The most curated, hand-tested, English-friendly ROMset for the Atari 2600 game console.
 
----
-
 
 ![atari-2600-champion-collection-updated Architecture](docs/architecture.svg)
 
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (Source)"]
+        UI["Root Entry"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["S, M, C"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Local Runtime"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
+
+---
 ## About This Collection
 
 The Atari 2600 was the first videogame console I grew up with, and I spent hours playing Combat, Pitfall, Pong, and more. You never forget your first.
@@ -966,102 +987,4 @@ These items are included because they represent important aspects of the Atari 2
 - The Entity (Prototype)
 - The Lord of the Rings: Journey to Rivendell (Prototype)
 - The Music Machine (NA)
-- The Official Frogger (NA)
-- Threshold (NA)
-- Thunderground (NA)
-- Thwocker (Prototype)
-- Time Pilot (NA)
-- Time Warp (NA)
-- Title Match Pro Wrestling (NA)
-- Tomarc the Barbarian (NA)
-- Tomcat: The F-14 Fighter Simulator (NA)
-- Tooth Protectors (NA)
-- Towering Inferno (NA)
-- Track and Field (NA)
-- Treasure Below (NTSC Conversion)
-- Treasure Island (EU)
-- Trick Shot (NA)
-- Tron: Deadly Discs (NA)
-- Tuby Bird (EU)
-- Tunnel Runner (NA)
-- Turbo (Prototype)
-- Turmoil (NA)
-- Tutankham (NA)
-
-### U (3 titles)
-- UFO Patrol
-- Universal Chaos (NA)
-- Up 'n Down (NA)
-
-### V (11 titles)
-- Vanguard (NA)
-- Vault Assault (NA)
-- Venetian Blinds (Visual Demo)
-- Venture (NA)
-- Video Checkers (NA)
-- Video Chess (NA)
-- Video Jogger (NA)
-- Video Life (NA)
-- Video Olympics (NA)
-- Video Pinball (NA)
-- Video Reflex (NA)
-
-### W (17 titles)
-- Wabbit (NA)
-- Walker (EU)
-- Wall Ball (NA)
-- Wall Break (EU)
-- Wall-Defender (NA)
-- Warlords (NA)
-- Warplock (NA)
-- Weltraumtunnel (EU)
-- Wing War (NTSC Conversion)
-- Wings (Prototype)
-- Winter Games (NA)
-- Wizard (Prototype)
-- Wizard of Wor (NA)
-- Word Zapper (NA)
-- Words-Attack (Prototype)
-- World End (NA)
-- Worm War I (NA)
-
-### X (3 titles)
-- X-Man (NA)
-- Xenophobe (NA)
-- Xevious (Prototype)
-
-### Y (1 title)
-- Yars' Revenge (NA)
-
-### Z (4 titles)
-- Z-Tack (NA)
-- Zaxxon (NA)
-- Zoo Fun (NA)
-- Zoo Keeper Sounds (Prototype)
-
----
-
-## Download Instructions
-
-For the complete collection with all files, visit the Archive.org page:
-
-https://archive.org/download/atari-2600-champion-collection-updated
-
-**Note**: Archive.org's torrent feature may not work reliably with large collections. Direct download is recommended for best results. Consider using a download manager like JDownloader 2's Link Grabber feature for reliable, fast downloads.
-
----
-
-## Version History
-
-- **Updated Version** (2022): Complete re-work with 57 new titles, upgraded revisions, and cleaner organization
-- **Original Collection**: Earlier version with fewer games and less organization
-
----
-
-## Contributing
-
-This collection is maintained as a preservation project. For suggestions, corrections, or to contribute to the Retro Game Champion community, visit retrogamechampion.com.
-
----
-
-*Preserving video game history, one ROM at a time.*
+- The Official Frogge
