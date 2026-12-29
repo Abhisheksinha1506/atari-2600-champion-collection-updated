@@ -4,6 +4,9 @@ The most curated, hand-tested, English-friendly ROMset for the Atari 2600 game c
 
 ---
 
+
+![atari-2600-champion-collection-updated Architecture](docs/architecture.svg)
+
 ## About This Collection
 
 The Atari 2600 was the first videogame console I grew up with, and I spent hours playing Combat, Pitfall, Pong, and more. You never forget your first.
