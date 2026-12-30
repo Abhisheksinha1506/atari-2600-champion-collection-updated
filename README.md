@@ -5,29 +5,7 @@ The most curated, hand-tested, English-friendly ROMset for the Atari 2600 game c
 ---
 
 
-![atari-2600-champion-collection-updated Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (Source)"]
-        UI["Root Entry"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["S, M, C"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of atari-2600-champion-collection-updated](docs/folder-map.svg)
 
 ## About This Collection
 
